@@ -1,0 +1,40 @@
+name: newb_bees
+description: A new Flutter package project.
+version: 0.0.1
+publish_to: none
+environment:
+  sdk: '>=2.15.0 <3.0.0'
+  flutter: '>=1.17.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.0.12
+  permission_handler: ^10.2.0
+  modal_bottom_sheet: ^2.0.1
+  flutter_svg: ^1.0.0
+  freezed_annotation: ^2.2.0
+  flutter_easyrefresh: ^2.2.1
+  flutter_riverpod: ^2.1.1
+  json_annotation: ^4.7.0
+  flutter_smart_dialog: ^4.7.1
+  r_dart_library:
+    git:
+      url: 'https://github.com/YK-Unit/r_dart_library.git'
+      ref: 0.4.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  build_runner: ^2.3.2
+  freezed: ^2.2.1
+  json_serializable: ^6.5.4
+flr:
+  core_version: 3.2.0
+  dartfmt_line_length: 80
+  assets:
+  - lib/assets
+flutter:
+  assets:
+  - packages/newb_bees/assets/images/icon_error_refresh_btn.svg
+  - packages/newb_bees/assets/images/icon_newb_info_sheet_close_btn.svg
+  - packages/newb_bees/assets/images/icon_sheet_back.svg

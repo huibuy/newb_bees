@@ -1,0 +1,43 @@
+name: newb_ui_kit
+description: A new Flutter package project.
+version: 0.0.1
+publish_to: none
+environment:
+  sdk: '>=2.18.4 <3.0.0'
+  flutter: '>=1.17.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  lottie: ^2.0.0
+  r_dart_library:
+    git:
+      url: 'https://github.com/YK-Unit/r_dart_library.git'
+      ref: 0.4.1
+  flutter_smart_dialog: ^4.7.1
+  lkr_themes:
+    git:
+      url: 'git@github-Uil-Nehz:bestsolana/app-newb_lkr_theme.git'
+      ref: babc85d
+  flutter_svg: ^1.1.6
+  modal_bottom_sheet: ^2.1.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+flr:
+  core_version: 3.2.0
+  dartfmt_line_length: 80
+  assets:
+  - lib/assets
+flutter:
+  assets:
+  - packages/newb_ui_kit/assets/images/icon_close.svg
+  - packages/newb_ui_kit/assets/images/icon_close_rounded.svg
+  - packages/newb_ui_kit/assets/images/icon_confirm.svg
+  - packages/newb_ui_kit/assets/images/icon_confirm_rounded.svg
+  - packages/newb_ui_kit/assets/images/icon_confirm_rounded_disable.svg
+  - packages/newb_ui_kit/assets/images/icon_input_clear.svg
+  - packages/newb_ui_kit/assets/images/icon_input_copy.svg
+  - packages/newb_ui_kit/assets/images/icon_input_paste.svg
+  - packages/newb_ui_kit/assets/images/icon_input_search.svg
+  - packages/newb_ui_kit/assets/lottie/loading.json
