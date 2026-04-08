@@ -16,8 +16,7 @@ dependencies:
   flutter_smart_dialog: ^4.7.1
   lkr_themes:
     git:
-      url: 'git@github-Uil-Nehz:bestsolana/app-newb_lkr_theme.git'
-      ref: babc85d
+      url: 'https://github.com/huibuy/app-newb_lkr_theme.git'
   flutter_svg: ^1.1.6
   modal_bottom_sheet: ^2.1.2
 dev_dependencies:
